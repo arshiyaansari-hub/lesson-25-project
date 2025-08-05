@@ -1,0 +1,28 @@
+<html>
+
+<head>
+    <title>Random Numbers with While Loop</title>
+</head>
+
+<body>
+
+    <h2>Random Numbers Generator</h2>
+    <div id="output"></div>
+
+    <script>
+        let randomNumbers = [];
+        let count = 0;
+
+        while (count < 5) {
+            let num = Math.floor(Math.random() * 100) + 1;
+            randomNumbers.push(num);
+            count++;
+        }
+
+        document.getElementById("output").innerHTML =
+            "<strong>Random Numbers:</strong> " + randomNumbers.join(", ");
+    </script>
+
+</body>
+
+</html>
